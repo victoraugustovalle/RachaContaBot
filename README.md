@@ -53,7 +53,7 @@ Fora do escopo desta versão: divisão customizada por pessoa, por enquanto a di
 | Bot | Telegram.Bot 22.10.1 (SDK oficial) | Long-polling — não precisa de URL pública nem HTTPS |
 | Banco | SQLite | Um arquivo `.db` local, sem servidor de banco separado |
 | ORM | EF Core 10 (Sqlite + Design) | Modelos, migrations, `DbContext` |
-| Câmbio | [api.frankfurter.dev](https://frankfurter.dev) | Cotação do dia pra conversão de moeda estrangeira, gratuita, sem chave, sem cadastro |
+| Câmbio | [api.frankfurter.dev](https://frankfurter.dev) | Cotação do dia pra conversão de moeda estrangeira, gratuita, sem chave, sem cadastro. Se não responder, o bot tenta allratestoday.com |
 | QR code | QRCoder 1.8.0 | Renderiza o payload do Pix em PNG, localmente, sem chamar API nenhuma |
 | Testes | xUnit + coverlet | 67 testes: algoritmo, parsing, integração com SQLite em memória, CRC16 do Pix |
 
